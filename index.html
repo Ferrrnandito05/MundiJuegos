@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+
+    <title>MundiJuegos | Catálogo de videojuegos</title>
+
+    <meta name="description"
+        content="Explorá un catálogo de videojuegos utilizando la API de RAWG. Buscá juegos, filtrá por género y agregalos a tu biblioteca.">
+
+    <meta name="keywords"
+        content="videojuegos, juegos, gaming, RAWG, API, catálogo de videojuegos">
+
+    <meta name="author"
+        content="Fer">
+
+    <meta name="robots"
+        content="index, follow">
+
+    <!-- Favicon (opcional) -->
+    <!-- <link rel="icon" href="img/favicon.ico"> -->
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@200;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <h1>MundiJuegos</h1>
+
+        </div>
+
+        <nav class="menu">
+
+            <ul>
+
+                <li>
+
+                    <a href="#juegos">
+                        Juegos
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#reseñas">
+                        Reseñas
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#contacto">
+                        Contacto
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- PRINCIPAL -->
+
+    <section class="principal" id="inicio">
+
+        <div class="principal-texto">
+
+            <h2>
+
+                Descubrí los mejores videojuegos
+
+            </h2>
+
+            <p>
+
+                Explorá un catálogo completo de videojuegos utilizando una API externa.
+                Buscá por nombre, filtrá por género y agregá tus juegos favoritos a tu biblioteca.
+
+            </p>
+
+            <a href="#juegos" class="btn">
+
+                Ver juegos
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- JUEGOS -->
+
+    <section class="juegos" id="juegos">
+
+        <h2>
+
+            Catálogo de Juegos
+
+        </h2>
+
+        <div class="controles">
+
+            <div>
+
+                <label for="buscador">
+
+                    Buscar videojuego
+
+                </label>
+
+                <input
+                    type="text"
+                    id="buscador"
+                    placeholder="Buscar juego...">
+
+            </div>
+
+            <div>
+
+                <label for="filtro">
+
+                    Filtrar por género
+
+                </label>
+
+                <select id="filtro">
+
+                    <option value="all">
+
+                        Todos los géneros
+
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <div
+            class="contenedor-cards"
+            id="contenedor-cards">
+
+        </div>
+
+    </section>
+    <!-- CARRITO -->
+
+<section class="carrito">
+
+    <h2>
+
+        Mi Biblioteca
+
+    </h2>
+
+    <div id="lista-carrito">
+
+    </div>
+
+    <h3>
+
+        Total:
+        <span id="total">$0</span>
+
+    </h3>
+
+    <button
+        id="btn-comprar"
+        aria-label="Finalizar compra">
+
+        Finalizar compra
+
+    </button>
+
+</section>
+
+
+<!-- RESEÑAS -->
+
+<section class="reseñas" id="reseñas">
+
+    <h2>
+
+        Reseñas de usuarios
+
+    </h2>
+
+    <div class="contenedor-reseñas">
+
+        <article class="reseña">
+
+            <h3>Juan</h3>
+
+            <p>
+
+                Excelente página, encontré muchos juegos interesantes.
+
+            </p>
+
+            <span>⭐⭐⭐⭐⭐</span>
+
+        </article>
+
+        <article class="reseña">
+
+            <h3>Sofía</h3>
+
+            <p>
+
+                Muy buena interfaz y bastante fácil de usar.
+
+            </p>
+
+            <span>⭐⭐⭐⭐</span>
+
+        </article>
+
+        <article class="reseña">
+
+            <h3>Lucas</h3>
+
+            <p>
+
+                Me gustó que tenga buscador y filtros.
+
+            </p>
+
+            <span>⭐⭐⭐⭐⭐</span>
+
+        </article>
+
+        <article class="reseña">
+
+            <h3>Enrique</h3>
+
+            <p>
+
+                Agregaría más información de cada juego.
+
+            </p>
+
+            <span>⭐⭐⭐</span>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACTO -->
+
+<section class="contacto" id="contacto">
+
+    <div class="info-contacto">
+
+        <h2>
+
+            Contacto
+
+        </h2>
+
+        <p>
+
+            Envíanos tu opinión sobre la página.
+
+        </p>
+
+    </div>
+
+    <form
+        action="https://formspree.io/f/xaqgrwpa"
+        method="POST">
+
+        <label for="nombre">
+
+            Nombre
+
+        </label>
+
+        <input
+            id="nombre"
+            type="text"
+            name="nombre"
+            placeholder="Nombre"
+            required>
+
+        <label for="email">
+
+            Correo electrónico
+
+        </label>
+
+        <input
+            id="email"
+            type="email"
+            name="email"
+            placeholder="Correo electrónico"
+            required>
+
+        <label for="mensaje">
+
+            Mensaje
+
+        </label>
+
+        <textarea
+            id="mensaje"
+            name="mensaje"
+            placeholder="Escribe tu mensaje"
+            required></textarea>
+
+        <button type="submit">
+
+            Enviar
+
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <p>
+
+        © 2026 MundiJuegos. Todos los derechos reservados.
+
+    </p>
+
+    <p>
+
+        Seguinos en nuestras redes.
+
+    </p>
+
+    <a href="mailto:MundiJuegos@gmail.com">
+
+        MundiJuegos@gmail.com
+
+    </a>
+
+</footer>
+
+
+<!-- BOTÓN CARRITO -->
+
+<button
+    id="abrir-carrito"
+    aria-label="Abrir carrito">
+
+    🛒
+
+</button>
+
+
+<!-- BOTÓN VOLVER ARRIBA -->
+
+<a
+    href="#inicio"
+    class="btn-inicio"
+    aria-label="Volver al inicio">
+
+    ⬆ Inicio
+
+</a>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

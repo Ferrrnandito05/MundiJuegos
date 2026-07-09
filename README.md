@@ -1,0 +1,1 @@
+Hola, aca esta mi trabajo final, Algunos detalles a tener en cuenta, los precios de los juegos cambian siempre por que los puse en un rango de 10 a 50 dolares, asi que cuando se reincie la pagina, los juegos del carrito quedan con el precio anterior antes que se actualizara, pero los precios son nuevos en la tienda. Solo eso espero que les guste!
